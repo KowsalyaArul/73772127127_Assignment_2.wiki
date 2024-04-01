@@ -11,10 +11,12 @@ Output:
 ![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Inventory.png)
 
 Output:
-
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Inventory%20output.png)
 
 
 3)Using multiple items while installing packages Syntax
+
+
 
 Output
 
