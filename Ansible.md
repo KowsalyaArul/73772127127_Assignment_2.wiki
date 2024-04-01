@@ -8,8 +8,11 @@ Output:
 
 2) Using Inventory Variables
 
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Inventory.png)
 
 Output:
+
+
 
 3)Using multiple items while installing packages Syntax
 
