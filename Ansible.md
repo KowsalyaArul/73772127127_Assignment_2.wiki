@@ -32,11 +32,11 @@ Output
 
 5) Download And Installing Apache
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Download%20%26%20Install.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/IA.png)
 
 Output
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Download%20%26%20Install%20output.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/IA%20OP.png)
 
 6) Checking Required Package Syntax
 
