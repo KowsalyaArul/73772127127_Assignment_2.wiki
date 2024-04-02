@@ -24,11 +24,11 @@ Output
 
 4) Installing Multiple Packages
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Multiple%20Package.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/MP.png)
 
 Output
 
-![]( https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Multiple%20package%20output.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/MP%20OP.png)
 
 5) Download And Installing Apache
 
