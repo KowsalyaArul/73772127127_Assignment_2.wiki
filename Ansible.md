@@ -16,12 +16,11 @@ Output:
 
 3)Using multiple items while installing packages Syntax
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Multiple%20items.png)
-
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/MI.png)
 
 Output
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Multiple%20items%20output.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/ML%20OP.png)
 
 4) Installing Multiple Packages
 
