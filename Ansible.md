@@ -40,8 +40,8 @@ Output
 
 6) Checking Required Package Syntax
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/package%20Syntax.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/PS.png)
 
 Output 
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Package%20syntax%20output.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/PS%20OP.png)
