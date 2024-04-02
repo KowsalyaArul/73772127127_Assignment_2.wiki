@@ -1,18 +1,18 @@
 1) Using Local Variables
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Local%20variables.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/LV.png)
 
 Output:
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Local%20variables%20output.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/LV%20OP.png)
 
 2) Using Inventory Variables
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Inventory.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/IV.png)
 
 Output:
 
-![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/Inventory%20output.png)
+![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/iv%20op.png)
 
 3)Using multiple items while installing packages Syntax
 
