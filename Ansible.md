@@ -1,3 +1,4 @@
+
 1) Using Local Variables
 
 ![](https://github.com/KowsalyaArul/73772127127_Assignment_2/blob/main/LV.png)
